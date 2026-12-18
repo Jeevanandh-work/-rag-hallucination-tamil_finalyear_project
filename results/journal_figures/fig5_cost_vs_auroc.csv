@@ -1,0 +1,6 @@
+method,extra_seconds_per_answer,auroc,ci_low,ci_high
+FREE,0.0,0.899,0.839,0.949
+FULL,6.83,0.91,0.854,0.958
+Semantic entropy,26.16,0.86,0.8,0.913
+"SelfCheck-NLI, 3 samples",6.83,0.69,0.601,0.772
+"SelfCheck-NLI, 10 samples",25.79,0.759,0.683,0.831

@@ -1,0 +1,5 @@
+content_language,instruction_language,abstained,n,rate,ci_low,ci_high,lower_bound
+Tamil,Tamil,1,91,0.011,0.002,0.06,False
+Tamil,English,52,91,0.571,0.469,0.668,True
+English,Tamil,2,126,0.016,0.004,0.056,False
+English,English,123,126,0.976,0.932,0.992,False

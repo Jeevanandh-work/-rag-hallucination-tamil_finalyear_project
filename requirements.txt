@@ -1,0 +1,27 @@
+# rag-hallucination-tamil project dependencies
+# Python 3.14.6 (Windows)
+# CUDA build: torch 2.14.1+cu126 (supports NVIDIA GPUs)
+# GPU: NVIDIA GeForce RTX 4060 Laptop (8 GB VRAM)
+
+# Core ML and numerical
+torch==2.14.1+cu126
+transformers==5.18.0
+sentence-transformers==6.1.0
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn>=1.3.0
+
+# Quantization and optimization
+bitsandbytes==0.50.2
+
+# Retrieval and indexing
+faiss-cpu==1.15.1
+
+# Data serialization and I/O
+joblib==1.6.0
+pyarrow==25.0.1
+datasets==5.0.1
+
+# Hugging Face ecosystem
+huggingface-hub==1.33.0
+sentencepiece==0.2.2

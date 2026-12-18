@@ -1,0 +1,5 @@
+split,value,FN,FP
+Passage answers question,NO,19,2
+Passage answers question,YES,3,11
+Context correct,True,10,6
+Context correct,False,12,7

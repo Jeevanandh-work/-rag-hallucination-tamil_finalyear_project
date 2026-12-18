@@ -1,0 +1,9 @@
+feature,label,coefficient
+ovl_frac,Passage overlap fraction,-1.5063273206690966
+greedy_min_logprob,Min log-prob,-1.1384111675513462
+score_margin,Retrieval score margin,-0.8082224365947018
+top1_score,Top-1 retrieval score,-0.47322788213280553
+truncated,Truncated output,-0.3907515731712912
+greedy_mean_logprob,Mean log-prob,-0.33240429751590767
+greedy_n_tokens,Generated tokens,-0.18912444151278068
+ans_n_words,Answer length (words),0.22484944877476187

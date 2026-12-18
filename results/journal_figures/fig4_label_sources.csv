@@ -1,0 +1,10 @@
+dataset,n,label_source,auroc,ci_low,ci_high
+Tamil,55,Judge,0.924,0.829,0.992
+Tamil,55,Annotator 1,0.878,0.772,0.957
+Tamil,55,Annotator 2,0.654,0.493,0.794
+Tamil,55,Consensus,0.771,0.634,0.887
+Tanglish,38,Judge,0.779,0.612,0.914
+Tanglish,38,Annotator 1,0.758,0.578,0.917
+Tanglish,38,Annotator 2,0.789,0.614,0.933
+Tanglish,38,Consensus,0.844,0.675,0.972
+Tamil CV,481,Judge,0.934,,

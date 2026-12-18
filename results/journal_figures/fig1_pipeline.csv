@@ -1,0 +1,9 @@
+stage,node,width_in,colour_code,hatch
+01,Question,0.6,#0072B2,///
+02,Retriever multilingual- e5-base article-level index,0.79,#56B4E9,\\\
+03,Top-1 passage,0.63,#0072B2,xx
+04,Generator Llama-3.1-8B 4-bit,0.76,#E69F00,..
+05,Greedy answer 3 sampled answers token log- probabilities,0.88,#E69F00,++
+06,"Signal groups Retrieval / log-probability / overlap: free, no extra calls NLI: 1 model call Consistency: 3 extra generations",1.24,#009E73,oo
+07,Fusion logistic regression,0.78,#CC79A7,///
+08,Hallucination score,0.72,#D55E00,\\\

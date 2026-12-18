@@ -1,0 +1,6 @@
+configuration,Abstention,Heuristic non-answer,English leakage,Truncation
+Mistral English prompt,0.9,0.0,0.2,0.0
+Mistral Tamil v2,0.05,0.4,0.1,0.5
+Tamil-LLaMA-7B,0.05,0.8,0.0,0.0
+Llama-3.1 120 tokens,0.0,0.45,0.1,0.25
+Llama-3.1 220 tokens (adopted),0.0,0.45,0.1,0.1

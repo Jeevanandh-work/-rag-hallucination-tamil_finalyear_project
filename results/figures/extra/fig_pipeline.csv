@@ -1,0 +1,13 @@
+x,y,w,h,text,fill
+0.0,7.6,2.8,1.3,Question,#FFFFFF
+3.35,7.6,2.8,1.3,"Retriever | multilingual-e5-base | + FAISS, 50,000 passages",#DDDDDD
+6.7,7.6,2.8,1.3,Top-1 passage,#FFFFFF
+10.05,7.6,2.8,1.3,"Generator | Llama-3.1-8B, 4-bit",#DDDDDD
+13.4,7.6,2.8,1.3,Greedy answer | + 3 samples | + log-probs,#FFFFFF
+0.35,4.4,8.200000000000001,0.85,Retrieval | free: no extra calls,#009E73
+0.35,3.45,8.200000000000001,0.85,Log-prob | free: no extra calls,#009E73
+0.35,2.5000000000000004,8.200000000000001,0.85,Overlap | free: no extra calls,#009E73
+0.35,1.5500000000000007,8.200000000000001,0.85,"NLI | 13.9 ms, 1 call",#F0E442
+0.35,0.6000000000000005,8.200000000000001,0.85,"Consistency | 6.7 s, 3 extra generations",#E69F00
+9.9,2.5,2.8,1.3,Fusion | (logistic regression),#56B4E9
+13.4,2.5,2.8,1.3,Hallucination score,#CC79A7

@@ -1,0 +1,5 @@
+actual,predicted,count,row_percent
+Grounded,Grounded,94,87.85046728971963
+Grounded,Hallucinated,13,12.149532710280374
+Hallucinated,Grounded,22,12.222222222222221
+Hallucinated,Hallucinated,158,87.77777777777777

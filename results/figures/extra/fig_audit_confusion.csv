@@ -1,0 +1,14 @@
+panel,human,judge,count
+hallucinated,Grounded,Grounded,16
+hallucinated,Grounded,Hallucinated,5
+hallucinated,Hallucinated,Grounded,7
+hallucinated,Hallucinated,Hallucinated,27
+supported,FULL,FULL,16
+supported,PARTIAL,FULL,4
+supported,NONE,FULL,3
+supported,FULL,PARTIAL,3
+supported,PARTIAL,PARTIAL,3
+supported,NONE,PARTIAL,4
+supported,FULL,NONE,2
+supported,PARTIAL,NONE,5
+supported,NONE,NONE,15

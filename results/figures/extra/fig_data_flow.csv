@@ -1,0 +1,13 @@
+name,text,x,y,w,h,fill
+Tamil corpus,"Tamil corpus | 946,544 rows",0.0,7.0,2.3,1.5,#DDDDDD
+"59,617","59,617 | unique articles",2.8,7.0,2.3,1.5,#DDDDDD
+"50,000","50,000 | corpus passages",5.6,7.0,2.3,1.5,#DDDDDD
+"1,000","1,000 | evaluation questions",0.0,3.6,2.3,1.8,#56B4E9
+500 sampled,500 sampled | for generation | (335 correct / | 165 incorrect top-1),2.8,3.6,2.3,1.8,#56B4E9
+300 labelled,300 labelled,5.6,3.6,2.3,1.8,#009E73
+287 answered,287 answered | (13 abstained),8.399999999999999,3.6,2.3,1.8,#009E73
+60 blind,60 blind | audit items,11.2,3.6,2.3,1.8,#E69F00
+55 paired,55 paired,14.0,3.6,2.3,1.8,#E69F00
+100 sampled,100 sampled,0.0,0.6,2.3,1.5,#CC79A7
+98 retained,98 retained,2.8,0.6,2.3,1.5,#CC79A7
+94 final,94 final,5.6,0.6,2.3,1.5,#CC79A7

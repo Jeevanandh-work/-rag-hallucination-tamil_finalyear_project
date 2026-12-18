@@ -1,0 +1,17 @@
+dataset,stage,count,description
+Tamil,1,"946,544",rows
+Tamil,2,"59,617",articles
+Tamil,3,"50,000",corpus one paragraph each
+Tamil,4,"1,000",questions
+Tamil,5,500,generated 335 correct / 165 incorrect top-1
+Tamil,6,500,labelled 19 abstained / 481 answered
+Tamil,7,100,audit 60 Tamil / 40 Tanglish
+Tanglish,1,100,sampled
+Tanglish,2,98,verified
+Tanglish,3,94,used
+English,1,"6,384,632",rows
+English,2,"90,995",articles
+English,3,"50,000",corpus
+English,4,"1,000",questions
+English,5,150,sampled
+English,6,64,answered
